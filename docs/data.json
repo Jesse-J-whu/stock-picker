@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-10 16:26:50",
+  "update_time": "2026-12-11 16:10:18",
   "timezone": "Asia/Shanghai",
-  "trade_date": "2026-12-10",
+  "trade_date": "2026-12-11",
   "data_quality": {
     "price_adjustment": "qfq",
     "volume_basis": "unadjusted shares/hand",
@@ -9,21 +9,21 @@
     "source": "腾讯前复权及流通市值（全量抓取）；Tushare当日日线校验",
     "fetch_errors": [],
     "short_history": 0,
-    "trade_date": "2026-12-10",
-    "reference_rows": 5580,
-    "sh_sz_trading_rows": 5222,
-    "market_cap_rows": 5222,
+    "trade_date": "2026-12-11",
+    "reference_rows": 5579,
+    "sh_sz_trading_rows": 5220,
+    "market_cap_rows": 5220,
     "market_cap_source": "Tencent quote field 44 (circulating market cap, 亿元)",
-    "excluded_risk_names": 191,
-    "universe": 5031,
-    "valid_histories": 5031,
-    "elapsed_seconds": 33,
+    "excluded_risk_names": 190,
+    "universe": 5030,
+    "valid_histories": 5030,
+    "elapsed_seconds": 556,
     "coverage": 1.0,
     "transport": "tencent-native-json-full-window-v1",
     "full_refetch_each_trade_date": true,
     "shared_snapshot": true,
     "strategy_counts": {
-      "evaluated": 4994,
+      "evaluated": 4993,
       "insufficient_history": 37,
       "errors": 0
     },
@@ -37,13 +37,13 @@
     {
       "code": "603956",
       "name": "威派格",
-      "price": 7.75,
-      "change_pct": 2.51,
-      "volume": 321856.25,
-      "turnover": 246678.306,
-      "open": 7.55,
-      "high": 7.94,
-      "low": 7.44
+      "price": 8.05,
+      "change_pct": 3.87,
+      "volume": 348840.0,
+      "turnover": 270307.388,
+      "open": 7.75,
+      "high": 8.05,
+      "low": 7.4
     }
   ]
 }
