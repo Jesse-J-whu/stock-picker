@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-14 16:53:18",
+  "update_time": "2026-12-15 16:10:03",
   "timezone": "Asia/Shanghai",
-  "trade_date": "2026-12-14",
+  "trade_date": "2026-12-15",
   "data_quality": {
     "price_adjustment": "qfq",
     "volume_basis": "unadjusted shares/hand",
@@ -9,7 +9,7 @@
     "source": "腾讯前复权及流通市值（全量抓取）；Tushare当日日线校验",
     "fetch_errors": [],
     "short_history": 0,
-    "trade_date": "2026-12-14",
+    "trade_date": "2026-12-15",
     "reference_rows": 5578,
     "sh_sz_trading_rows": 5219,
     "market_cap_rows": 5219,
@@ -17,7 +17,7 @@
     "excluded_risk_names": 190,
     "universe": 5029,
     "valid_histories": 5029,
-    "elapsed_seconds": 35,
+    "elapsed_seconds": 545,
     "coverage": 1.0,
     "transport": "tencent-native-json-full-window-v1",
     "full_refetch_each_trade_date": true,
@@ -32,29 +32,18 @@
   "strategy": "周线爆发",
   "adjustment": "qfq",
   "data_source": "腾讯前复权及流通市值（全量抓取）；Tushare当日日线校验",
-  "count": 2,
+  "count": 1,
   "stocks": [
     {
       "code": "000719",
       "name": "中原传媒",
-      "price": 13.27,
-      "change_pct": 1.22,
-      "volume": 60495.0,
-      "turnover": 80213.308,
-      "open": 13.09,
-      "high": 13.4,
-      "low": 13.06
-    },
-    {
-      "code": "603956",
-      "name": "威派格",
-      "price": 7.7,
-      "change_pct": -4.35,
-      "volume": 274480.6,
-      "turnover": 215265.27,
-      "open": 8.26,
-      "high": 8.26,
-      "low": 7.66
+      "price": 13.47,
+      "change_pct": 1.51,
+      "volume": 92123.7,
+      "turnover": 124328.0125,
+      "open": 13.27,
+      "high": 13.61,
+      "low": 13.2
     }
   ]
 }
