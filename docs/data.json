@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-15 16:10:03",
+  "update_time": "2026-12-16 16:09:55",
   "timezone": "Asia/Shanghai",
-  "trade_date": "2026-12-15",
+  "trade_date": "2026-12-16",
   "data_quality": {
     "price_adjustment": "qfq",
     "volume_basis": "unadjusted shares/hand",
@@ -9,21 +9,21 @@
     "source": "腾讯前复权及流通市值（全量抓取）；Tushare当日日线校验",
     "fetch_errors": [],
     "short_history": 0,
-    "trade_date": "2026-12-15",
-    "reference_rows": 5578,
-    "sh_sz_trading_rows": 5219,
-    "market_cap_rows": 5219,
+    "trade_date": "2026-12-16",
+    "reference_rows": 5576,
+    "sh_sz_trading_rows": 5217,
+    "market_cap_rows": 5217,
     "market_cap_source": "Tencent quote field 44 (circulating market cap, 亿元)",
     "excluded_risk_names": 190,
-    "universe": 5029,
-    "valid_histories": 5029,
-    "elapsed_seconds": 545,
+    "universe": 5027,
+    "valid_histories": 5027,
+    "elapsed_seconds": 538,
     "coverage": 1.0,
     "transport": "tencent-native-json-full-window-v1",
     "full_refetch_each_trade_date": true,
     "shared_snapshot": true,
     "strategy_counts": {
-      "evaluated": 4993,
+      "evaluated": 4991,
       "insufficient_history": 36,
       "errors": 0
     },
@@ -37,13 +37,13 @@
     {
       "code": "000719",
       "name": "中原传媒",
-      "price": 13.47,
-      "change_pct": 1.51,
-      "volume": 92123.7,
-      "turnover": 124328.0125,
-      "open": 13.27,
-      "high": 13.61,
-      "low": 13.2
+      "price": 13.34,
+      "change_pct": -0.97,
+      "volume": 106926.06,
+      "turnover": 143526.39031,
+      "open": 13.41,
+      "high": 13.66,
+      "low": 13.28
     }
   ]
 }
