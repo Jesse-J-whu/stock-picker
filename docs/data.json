@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-17 16:37:45",
+  "update_time": "2026-12-17 16:59:42",
   "timezone": "Asia/Shanghai",
   "trade_date": "2026-12-17",
   "data_quality": {
@@ -17,7 +17,7 @@
     "excluded_risk_names": 190,
     "universe": 5028,
     "valid_histories": 5028,
-    "elapsed_seconds": 41,
+    "elapsed_seconds": 39,
     "coverage": 1.0,
     "transport": "tencent-native-json-full-window-v1",
     "full_refetch_each_trade_date": true,
