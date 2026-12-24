@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-23 16:10:08",
+  "update_time": "2026-12-24 16:10:19",
   "timezone": "Asia/Shanghai",
-  "trade_date": "2026-12-23",
+  "trade_date": "2026-12-24",
   "data_quality": {
     "price_adjustment": "qfq",
     "volume_basis": "unadjusted shares/hand",
@@ -9,21 +9,21 @@
     "source": "腾讯前复权及流通市值（全量抓取）；Tushare当日日线校验",
     "fetch_errors": [],
     "short_history": 0,
-    "trade_date": "2026-12-23",
-    "reference_rows": 5575,
-    "sh_sz_trading_rows": 5215,
-    "market_cap_rows": 5215,
+    "trade_date": "2026-12-24",
+    "reference_rows": 5573,
+    "sh_sz_trading_rows": 5213,
+    "market_cap_rows": 5213,
     "market_cap_source": "Tencent quote field 44 (circulating market cap, 亿元)",
-    "excluded_risk_names": 190,
-    "universe": 5025,
-    "valid_histories": 5025,
-    "elapsed_seconds": 547,
+    "excluded_risk_names": 189,
+    "universe": 5024,
+    "valid_histories": 5024,
+    "elapsed_seconds": 558,
     "coverage": 1.0,
     "transport": "tencent-native-json-full-window-v1",
     "full_refetch_each_trade_date": true,
     "shared_snapshot": true,
     "strategy_counts": {
-      "evaluated": 4988,
+      "evaluated": 4987,
       "insufficient_history": 37,
       "errors": 0
     },
@@ -32,18 +32,29 @@
   "strategy": "周线爆发",
   "adjustment": "qfq",
   "data_source": "腾讯前复权及流通市值（全量抓取）；Tushare当日日线校验",
-  "count": 1,
+  "count": 2,
   "stocks": [
     {
       "code": "600428",
       "name": "中远海特",
-      "price": 13.43,
-      "change_pct": 2.91,
-      "volume": 487466.47,
-      "turnover": 650184.09,
-      "open": 13.05,
-      "high": 13.61,
-      "low": 12.95
+      "price": 13.4,
+      "change_pct": -0.22,
+      "volume": 412696.77,
+      "turnover": 548283.744,
+      "open": 13.52,
+      "high": 13.53,
+      "low": 13.0
+    },
+    {
+      "code": "603311",
+      "name": "金海高科",
+      "price": 29.6,
+      "change_pct": 5.9,
+      "volume": 67712.0,
+      "turnover": 199354.801,
+      "open": 28.1,
+      "high": 30.06,
+      "low": 28.1
     }
   ]
 }
