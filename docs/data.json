@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-29 16:10:14",
+  "update_time": "2026-12-30 16:10:23",
   "timezone": "Asia/Shanghai",
-  "trade_date": "2026-12-29",
+  "trade_date": "2026-12-30",
   "data_quality": {
     "price_adjustment": "qfq",
     "volume_basis": "unadjusted shares/hand",
@@ -9,21 +9,21 @@
     "source": "腾讯前复权及流通市值（全量抓取）；Tushare当日日线校验",
     "fetch_errors": [],
     "short_history": 0,
-    "trade_date": "2026-12-29",
-    "reference_rows": 5576,
-    "sh_sz_trading_rows": 5216,
-    "market_cap_rows": 5216,
+    "trade_date": "2026-12-30",
+    "reference_rows": 5577,
+    "sh_sz_trading_rows": 5217,
+    "market_cap_rows": 5217,
     "market_cap_source": "Tencent quote field 44 (circulating market cap, 亿元)",
-    "excluded_risk_names": 189,
-    "universe": 5027,
-    "valid_histories": 5027,
-    "elapsed_seconds": 553,
+    "excluded_risk_names": 187,
+    "universe": 5030,
+    "valid_histories": 5030,
+    "elapsed_seconds": 562,
     "coverage": 1.0,
     "transport": "tencent-native-json-full-window-v1",
     "full_refetch_each_trade_date": true,
     "shared_snapshot": true,
     "strategy_counts": {
-      "evaluated": 4990,
+      "evaluated": 4993,
       "insufficient_history": 37,
       "errors": 0
     },
@@ -37,24 +37,24 @@
     {
       "code": "600428",
       "name": "中远海特",
-      "price": 13.62,
-      "change_pct": -0.15,
-      "volume": 415854.72,
-      "turnover": 568757.371,
-      "open": 13.64,
-      "high": 13.97,
-      "low": 13.51
+      "price": 13.87,
+      "change_pct": 1.84,
+      "volume": 325404.03,
+      "turnover": 448399.438,
+      "open": 13.68,
+      "high": 13.94,
+      "low": 13.6
     },
     {
       "code": "688131",
       "name": "皓元医药",
-      "price": 103.0,
-      "change_pct": 0.49,
-      "volume": 57111.48,
-      "turnover": 593140.972,
-      "open": 103.27,
-      "high": 106.66,
-      "low": 101.87
+      "price": 100.9,
+      "change_pct": -2.04,
+      "volume": 72800.0,
+      "turnover": 731816.067,
+      "open": 102.03,
+      "high": 103.0,
+      "low": 98.0
     }
   ]
 }
