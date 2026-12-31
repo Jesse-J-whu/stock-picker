@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-30 16:10:23",
+  "update_time": "2026-12-31 16:10:38",
   "timezone": "Asia/Shanghai",
-  "trade_date": "2026-12-30",
+  "trade_date": "2026-12-31",
   "data_quality": {
     "price_adjustment": "qfq",
     "volume_basis": "unadjusted shares/hand",
@@ -9,22 +9,22 @@
     "source": "腾讯前复权及流通市值（全量抓取）；Tushare当日日线校验",
     "fetch_errors": [],
     "short_history": 0,
-    "trade_date": "2026-12-30",
-    "reference_rows": 5577,
-    "sh_sz_trading_rows": 5217,
-    "market_cap_rows": 5217,
+    "trade_date": "2026-12-31",
+    "reference_rows": 5580,
+    "sh_sz_trading_rows": 5219,
+    "market_cap_rows": 5219,
     "market_cap_source": "Tencent quote field 44 (circulating market cap, 亿元)",
-    "excluded_risk_names": 187,
-    "universe": 5030,
-    "valid_histories": 5030,
-    "elapsed_seconds": 562,
+    "excluded_risk_names": 188,
+    "universe": 5031,
+    "valid_histories": 5031,
+    "elapsed_seconds": 574,
     "coverage": 1.0,
     "transport": "tencent-native-json-full-window-v1",
     "full_refetch_each_trade_date": true,
     "shared_snapshot": true,
     "strategy_counts": {
       "evaluated": 4993,
-      "insufficient_history": 37,
+      "insufficient_history": 38,
       "errors": 0
     },
     "note": "周/月包含当前未结束周期；成交量不复权；短历史股票单列，不算网络失败"
@@ -35,26 +35,26 @@
   "count": 2,
   "stocks": [
     {
-      "code": "600428",
-      "name": "中远海特",
-      "price": 13.87,
-      "change_pct": 1.84,
-      "volume": 325404.03,
-      "turnover": 448399.438,
-      "open": 13.68,
-      "high": 13.94,
-      "low": 13.6
-    },
-    {
       "code": "688131",
       "name": "皓元医药",
-      "price": 100.9,
-      "change_pct": -2.04,
-      "volume": 72800.0,
-      "turnover": 731816.067,
-      "open": 102.03,
-      "high": 103.0,
-      "low": 98.0
+      "price": 105.97,
+      "change_pct": 5.02,
+      "volume": 65117.87,
+      "turnover": 679686.929,
+      "open": 101.86,
+      "high": 106.45,
+      "low": 100.48
+    },
+    {
+      "code": "600428",
+      "name": "中远海特",
+      "price": 13.68,
+      "change_pct": -1.37,
+      "volume": 388774.85,
+      "turnover": 529032.114,
+      "open": 13.9,
+      "high": 13.9,
+      "low": 13.42
     }
   ]
 }
